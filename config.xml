@@ -1,0 +1,48 @@
+<premios>
+
+	<tiradas max="20000" />
+	<ruleta zonas="12" url="rueda.png" />
+
+	<casillas>
+		<casilla premio="0">
+		 	<lugar posicion="0" />
+		 	<lugar posicion="4" />
+		 	<lugar posicion="8" />
+		</casilla>
+		<casilla premio="1">
+		 	<lugar posicion="1" />
+		 	<lugar posicion="5" />
+		 	<lugar posicion="9" />
+		</casilla>
+		<casilla premio="2">
+		 	<lugar posicion="2" />
+		 	<lugar posicion="6" />
+		 	<lugar posicion="10" />
+		</casilla>
+		<casilla premio="3">
+		 	<lugar posicion="3" />
+		 	<lugar posicion="7" />
+		 	<lugar posicion="11" />
+		</casilla>
+	</casillas>
+	
+	<bloques>
+		<bloque num="0">
+			<premio num="3" />
+			<premio num="3" />
+			<premio num="3" />
+			<premio num="3" />
+
+			<premio num="1" />
+			<premio num="1" />
+			<premio num="1" />
+
+			<premio num="0" />
+			<premio num="0" />
+			
+			<premio num="2" />
+			
+		</bloque>
+	</bloques>
+
+</premios>

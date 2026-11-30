@@ -1,0 +1,23 @@
+# Flash / ActionScript build output (self-contained duplicates of the published sources)
+bin/
+obj/
+build/
+Ruleta_export/
+Ruleta_export.zip
+
+# Reference copies of other projects (none present in this snapshot)
+Copia de */
+Backup_old/
+
+# Editor, IDE and OS temp files
+.vs/
+.idea/
+*.user
+*.log
+*.tmp
+*.bak
+*~
+Thumbs.db
+Desktop.ini
+.DS_Store
+._*
